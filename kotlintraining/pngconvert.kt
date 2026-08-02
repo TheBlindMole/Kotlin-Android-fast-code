@@ -1,9 +1,10 @@
 // kotlin to convert image using bitmap 
 
 
-import java.awt.image.BufferedImage
-import java.io.File
-import javax.imageio.ImageIO
+//if you want to use java and test the code: 
+//import java.awt.image.BufferedImage
+//import java.io.File
+//import javax.imageio.ImageIO
 
 
 import android.graphics.Bitmap
